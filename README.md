@@ -1,5 +1,11 @@
 # Projeto Integrador Técnico em IA — Public Servant Salary Analysis & Prediction
 
+![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-4-5B4638?logo=Python&logoColor=white)
+
 Academic project (Integrador for **Técnico em IA at IFNMG**) that imports public servant data from the transparency API of **Governador Valadares (MG, Brazil)** to analyze and predict salaries using statistics and Machine Learning.
 
 ## Features
